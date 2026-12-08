@@ -44,6 +44,7 @@
 - [8. Model Leaderboards & Benchmarks](#8-model-leaderboards--benchmarks)
 - [9. Quick Start (OpenAI-Compatible Setup)](#9-quick-start-openai-compatible-setup)
 - [10. Retired Services, Common Myths & Safety Checklist](#10-retired-services-common-myths--safety-checklist)
+- [Friends & Community](#friends--community)
 - [Contributing](#contributing)
 
 ---
@@ -348,6 +349,10 @@ print(resp.choices[0].message.content)
 5. **Handle `429` gracefully:** Implement exponential backoff and fallback providers; never rely on free tiers for production SLAs.
 
 ---
+
+## Friends & Community
+
+- **[LINUX DO](https://linux.do/)** — An active developer & AI enthusiast community sharing tech discussions, open-source tools, and AI resources.
 
 ## Contributing
 
