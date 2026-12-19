@@ -113,6 +113,7 @@ Most providers below expose an **OpenAI-compatible** `/v1/chat/completions` endp
 | **[UncloseAI](https://uncloseai.com/)** | Zero-signup OpenAI-compatible public endpoints | Hermes, Qwen Coder, TTS | No | Community-hosted open-source initiative for experimentation. |
 | **[LLM7.io](https://llm7.io/)** | Unified gateway with rotating open models (`turbo` models still answer without key) | `gpt-oss:20b` & rotating lightweight open models | Optional / API Key | Endpoint: `https://api.llm7.io/v1`. Undocumented keyless tier may change without notice. |
 | **[AnyAPI.ai](https://anyapi.ai/)** | Unified multi-model router with free entry tier | Llama, Qwen, Gemma, Mistral, DeepSeek, etc. | Yes | Check live console for current RPM/RPD caps and eligible free models. |
+| **[OriginCoder](https://origincoder.com/)** | Permanent **$0 input / $0 output** free channel for `deepseek-v4.1-flash` (no card or prepayment; shared capacity); other models are pay-as-you-go | `deepseek-v4.1-flash` (free); pay-as-you-go multi-model catalog | Yes (no card) | OpenAI-compatible endpoint: `https://origincoder.com/v1`. China mainland mirror: [cn.origincoder.com](https://cn.origincoder.com/). [DeepSeek Free Guide](https://origincoder.com/guides/deepseek-api-gateway) |
 
 ---
 
