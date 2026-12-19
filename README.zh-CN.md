@@ -113,6 +113,7 @@
 | **[UncloseAI](https://uncloseai.com/)** | 免注册、OpenAI 兼容的公益开源接口 | Hermes、Qwen Coder、TTS 语音 | 否 | 社区驱动的开源算力项目，适合本地实验与脚本测试。 |
 | **[LLM7.io](https://llm7.io/)** | 统一聚合网关（`turbo` 模型目前仍可免 Key 响应） | `gpt-oss:20b` 及轮换轻量开源模型 | 可选 / API Key | 端点：`https://api.llm7.io/v1`；官方文档已不再明示免费层规则，可能随时调整。 |
 | **[AnyAPI.ai](https://anyapi.ai/)** | 多模型统一路由，提供免费入门额度 | Llama、Qwen、Gemma、Mistral、DeepSeek 等 | 是 | 实时 RPM/RPD 上限与免费模型清单请以控制台为准。 |
+| **[OriginCoder](https://origincoder.com/)** | 仅指定模型 `deepseek-v4.1-flash` **长期免费（$0 输入 / $0 输出，免绑卡、免预充，共享容量）**；其余模型按量付费 | `deepseek-v4.1-flash`（免费）；其余多模型按量付费 | 是（免绑卡） | OpenAI 兼容端点：`https://origincoder.com/v1`；支持国内镜像直连 [cn.origincoder.com](https://cn.origincoder.com/)。[免费通道指南](https://origincoder.com/guides/deepseek-api-gateway) |
 
 ---
 
