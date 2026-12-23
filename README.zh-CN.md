@@ -88,6 +88,7 @@
 | **[IBM watsonx.ai (Lite)](https://www.ibm.com/products/watsonx-ai)** | **每月 300,000 基础模型 Token** + 20 CUH + 每月 100 页文本提取（约 2 RPS） | `gpt-oss-120b`、Llama 3.3 70B、Mistral Small、IBM Granite | 视 IBM Cloud 区域而定 | 支持 REST / SDK | 永久按月重置的企业评估免费档，单账号限 1 实例 / 1 用户。 |
 | **[Runcrate](https://www.runcrate.ai/inference/pricing)** | **每周重置**免费推理额度（每周一刷新，工作空间共享） | `openai/gpt-oss-120b`、`Qwen3.8-Flash`（2026-12 已缩减免费清单） | 否（需满 30 天 GitHub 账号） | 是（`https://api.runcrate.ai/v1`） | 注意：GLM 5.3 / DeepSeek V4.1 Flash 已于 2026 年 12 月移出免费列表；Google 登录需绑卡。[定价页](https://www.runcrate.ai/inference/pricing) |
 | **[OpenCode Console (Zen)](https://opencode.ai/)** | 约 10 款轮换编程模型输入/输出/缓存均为 **$0** | 轮换免费编程模型（如 DeepSeek Flash、HY4 Flash、Nemotron VL 等） | 否 | 是 | 集成在 OpenCode 终端内（`/connect`）；部分免费模型无零留存保障，传私有代码前请看模型隐私标注。 |
+| **[X-APIKEY](https://x-apikey.com/free-token)** | 每日签到领取 Free Token（需验证码）：每个模型 100 次/天 + 3,000,000 tokens/天（UTC+7 00:00 重置；邀请加 +50 次请求和 +2M tokens） | `deepseek-v4.1-flash-1017`（1M 上下文，384K 输出）、`hy4-flash`（1M 上下文，384K 输出） | 否 | 是（`https://api.x-apikey.com/v1`） | OpenAI 兼容网关，另含 4K 图像生成、XVoice TTS/STT 与 B2B 商品目录；其余按量付费自 ~$1 USD 起。[Free Token](https://x-apikey.com/free-token) · [实时目录](https://x-apikey.com/api/pricing) |
 
 ### 1.2 大额注册赠金 / 试用额度
 
