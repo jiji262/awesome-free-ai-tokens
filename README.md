@@ -395,6 +395,7 @@ print(resp.choices[0].message.content)
 ## Friends & Community
 
 - **[LINUX DO](https://linux.do/)** — An active developer & AI enthusiast community sharing tech discussions, open-source tools, and AI resources.
+- **[TokenFind AI算力站](https://tokenfind.cn)** — A free directory comparing free AI API credits and pricing across 330+ providers (Chinese UI), linking out to each provider's official claim page; no reselling.
 
 ## Contributing
 
